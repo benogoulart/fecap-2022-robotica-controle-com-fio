@@ -30,9 +30,7 @@ Atividade de Robotica (Aula 10) - robo com controle com fio (simulador).
 
 ## Conteudo
 
-- `Aula 10 - Atividade - ROB - INF - Robo com Controle com Fio - Simulador.docx` (arquivo original do Google Drive)
-
-(Importacao do conteudo pendente: arquivo estava apenas na nuvem no OneDrive no momento da organizacao.)
+- `Aula 10 - Atividade - ROB - INF - Robô com Controle com Fio - Simulador.docx` (arquivo original importado do Google Drive)
 
 ## Tecnologias
 
